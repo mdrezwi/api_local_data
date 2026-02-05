@@ -1,0 +1,37 @@
+[
+    {"id": 1, "name": "Amit Sharma", "address": "Delhi", "email": "amit.sharma@gmail.com", "phone": "98100-12345", "skills": ["Python", "Django"], "gender": "Male"},
+    {"id": 2, "name": "Neha Verma", "address": "Mumbai", "email": "neha.verma@yahoo.com", "phone": "98220-23456", "skills": ["HR Management", "Recruitment"], "gender": "Female"},
+    {"id": 3, "name": "Rohit Singh", "address": "Bangalore", "email": "rohit.singh@outlook.com", "phone": "99000-34567", "skills": ["JavaScript", "Angular"], "gender": "Male"},
+    {"id": 4, "name": "Ananya Das", "address": "Kolkata", "email": "ananya.das@gmail.com", "phone": "98300-45678", "skills": ["UI/UX", "Figma"], "gender": "Female"},
+    {"id": 5, "name": "Kunal Mehta", "address": "Ahmedabad", "email": "kunal.mehta@gmail.com", "phone": "98980-56789", "skills": ["Accounting", "GST"], "gender": "Male"},
+
+    {"id": 6, "name": "Sahil Khan", "address": "Pune", "email": "sahil.khan@outlook.com", "phone": "97650-11111", "skills": ["DevOps", "Docker"], "gender": "Rather not say"},
+    {"id": 7, "name": "Priyanka Iyer", "address": "Chennai", "email": "priyanka.iyer@gmail.com", "phone": "99400-22222", "skills": ["Testing", "Automation"], "gender": "Female"},
+    {"id": 8, "name": "Arjun Patel", "address": "Surat", "email": "arjun.patel@yahoo.com", "phone": "98790-33333", "skills": ["Sales", "CRM"], "gender": "Male"},
+    {"id": 9, "name": "Ritika Jain", "address": "Jaipur", "email": "ritika.jain@gmail.com", "phone": "97840-44444", "skills": ["Content Writing", "SEO"], "gender": "Female"},
+    {"id": 10, "name": "Manish Gupta", "address": "Noida", "email": "manish.gupta@outlook.com", "phone": "98180-55555", "skills": ["Java", "Spring Boot"], "gender": "Male"},
+
+    {"id": 11, "name": "Suman Roy", "address": "Howrah", "email": "suman.roy@gmail.com", "phone": "98310-66666", "skills": ["Network Security", "Linux"], "gender": "Rather not say"},
+    {"id": 12, "name": "Deepika Rao", "address": "Hyderabad", "email": "deepika.rao@yahoo.com", "phone": "99590-77777", "skills": ["Data Analysis", "Power BI"], "gender": "Female"},
+    {"id": 13, "name": "Nikhil Bansal", "address": "Gurgaon", "email": "nikhil.bansal@gmail.com", "phone": "99990-88888", "skills": ["Product Management"], "gender": "Male"},
+    {"id": 14, "name": "Farah Ali", "address": "Lucknow", "email": "farah.ali@outlook.com", "phone": "97950-99999", "skills": ["Digital Marketing"], "gender": "Female"},
+    {"id": 15, "name": "Vikas Yadav", "address": "Kanpur", "email": "vikas.yadav@gmail.com", "phone": "91200-12121", "skills": ["Operations", "Logistics"], "gender": "Male"},
+
+    {"id": 16, "name": "Ravi Chatterjee", "address": "Durgapur", "email": "ravi.chat@gmail.com", "phone": "94740-13131", "skills": ["Machine Learning"], "gender": "Rather not say"},
+    {"id": 17, "name": "Meenal Kapoor", "address": "Indore", "email": "meenal.kapoor@gmail.com", "phone": "93000-14141", "skills": ["Finance", "Excel"], "gender": "Female"},
+    {"id": 18, "name": "Ashok Nair", "address": "Kochi", "email": "ashok.nair@yahoo.com", "phone": "98470-15151", "skills": ["Cloud", "AWS"], "gender": "Male"},
+    {"id": 19, "name": "Sneha Paul", "address": "Siliguri", "email": "sneha.paul@gmail.com", "phone": "94340-16161", "skills": ["Customer Support"], "gender": "Female"},
+    {"id": 20, "name": "Tarun Malhotra", "address": "Chandigarh", "email": "tarun.malhotra@outlook.com", "phone": "98880-17171", "skills": ["Business Development"], "gender": "Male"},
+
+    {"id": 21, "name": "Ishita Sen", "address": "Asansol", "email": "ishita.sen@gmail.com", "phone": "94330-18181", "skills": ["Teaching", "Curriculum Design"], "gender": "Female"},
+    {"id": 22, "name": "Rahul Dutta", "address": "Agartala", "email": "rahul.dutta@yahoo.com", "phone": "96120-19191", "skills": ["System Admin"], "gender": "Male"},
+    {"id": 23, "name": "Pooja Mishra", "address": "Bhopal", "email": "pooja.mishra@gmail.com", "phone": "94060-20202", "skills": ["Public Relations"], "gender": "Female"},
+    {"id": 24, "name": "Sameer Sheikh", "address": "Nashik", "email": "sameer.sheikh@outlook.com", "phone": "90280-21212", "skills": ["Video Editing"], "gender": "Rather not say"},
+    {"id": 25, "name": "Alok Pandey", "address": "Varanasi", "email": "alok.pandey@gmail.com", "phone": "94500-22222", "skills": ["Research", "Documentation"], "gender": "Male"},
+
+    {"id": 26, "name": "Kavita Joshi", "address": "Udaipur", "email": "kavita.joshi@gmail.com", "phone": "94140-23232", "skills": ["Interior Design"], "gender": "Female"},
+    {"id": 27, "name": "Mohit Aggarwal", "address": "Panipat", "email": "mohit.aggarwal@yahoo.com", "phone": "90500-24242", "skills": ["Manufacturing"], "gender": "Male"},
+    {"id": 28, "name": "Nandini Bose", "address": "Shantiniketan", "email": "nandini.bose@gmail.com", "phone": "94750-25252", "skills": ["Fine Arts"], "gender": "Female"},
+    {"id": 29, "name": "Aditya Kulkarni", "address": "Kolhapur", "email": "aditya.kulkarni@outlook.com", "phone": "93700-26262", "skills": ["Embedded Systems"], "gender": "Male"},
+    {"id": 30, "name": "Dev Sen", "address": "Ranchi", "email": "dev.sen@gmail.com", "phone": "94310-27272", "skills": ["Cyber Security"], "gender": "Rather not say"}
+]

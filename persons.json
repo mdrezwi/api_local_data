@@ -1,0 +1,50 @@
+[
+    {"name": "Alex", 
+     "address": "New York", 
+     "email": "alex345@hotmail.com", 
+     "phone": "212-555-1234", 
+     "skills": ["Python", "Data Analysis", "Communication"], 
+     "gender": "Male"},
+
+    {"name": "John", 
+     "address": "California", 
+     "email": "john123@gmail.com", 
+     "phone": "415-555-5678", 
+     "skills": ["JavaScript", "React", "CSS"], 
+     "gender": "Male"},
+
+    {"name": "Maria", 
+     "address": "Chicago", 
+     "email": "maria987@yahoo.com", 
+     "phone": "312-555-7654", 
+     "skills": ["Project Management", "Agile", "Scrum"], 
+     "gender": "Female"},
+
+    {"name": "Sam", 
+     "address": "Austin", 
+     "email": "sam.dev@outlook.com", 
+     "phone": "512-555-9012", 
+     "skills": ["DevOps", "Docker", "Linux"], 
+     "gender": "Rather not say"},
+
+    {"name": "Taylor", 
+     "address": "Seattle", 
+     "email": "taylor.codes@gmail.com", 
+     "phone": "206-555-3344", 
+     "skills": ["UI/UX Design", "Figma", "Accessibility"], 
+     "gender": "Rather not say"},
+
+    {"name": "Priya", 
+     "address": "San Jose", 
+     "email": "priya.tech@yahoo.com", 
+     "phone": "408-555-7788", 
+     "skills": ["Machine Learning", "Python", "Statistics"], 
+     "gender": "Female"},
+
+    {"name": "Chris", 
+     "address": "Boston", 
+     "email": "chris_pm@hotmail.com", 
+     "phone": "617-555-2468", 
+     "skills": ["Business Analysis", "Stakeholder Management"], 
+     "gender": "Rather not say"}
+]
